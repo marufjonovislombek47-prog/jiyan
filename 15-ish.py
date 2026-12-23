@@ -1,0 +1,13 @@
+ism_familiya = input("Ism va familiyangizni kiriting: ")
+yosh = int(input("Yoshingizni kiriting: "))
+tugilgan_yil = int(input("Tug'ilgan yilingizni kiriting: "))
+boy = float(input("Bo'yingizni kiriting (metrda): "))
+til = input("Sevimli dasturlash tilingizni kiriting: ")
+
+print("========== MEN HAQIMDA ==========")
+print(f"Ism: {ism_familiya}")
+print(f"Yosh: {yosh}")
+print(f"Tug'ilgan yil: {tugilgan_yil}")
+print(f"Bo'y: {boy} metr")
+print(f"Sevimli dasturlash tili: {til}")
+print("=================================")
